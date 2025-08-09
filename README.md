@@ -49,7 +49,7 @@ int main() {
 
 خروجی:
 
-![malloc return value](image.png)
+![malloc return value](./figs/image.png)
 
 خروجی `malloc`
 در واقع آدرس آن 
@@ -63,7 +63,7 @@ instance
 `ps -o user,vsz,rss,pmem,fname -e`
 می‌خواهیم وضعیت حافظه‌ی پردازه‌ها را بررسی کنیم:
 
-![ps -o user,vsz,rss,pmem,fname -e](image-1.png)
+![ps -o user,vsz,rss,pmem,fname -e](./figs/image-1.png)
 
 
 ستون‌های مشخص شده:
@@ -88,20 +88,20 @@ instance
 - بخش `stack` که متغیر‌های محلی، پارامتر‌های توابع و مقادیر بازگشتی آن ها در آن قرار دارند.
 
 
-![memort parts](6-1.JPG)
+![memort parts](./figs/6-1.JPG)
 
 
 ابتدا به کمک دستور زیر،محل قرار‌گیری دستور
 `ls`
 را در فایل‌سیستم پیدا می‌کنیم:
 
-![which ls](image-2.png)
+![which ls](./figs/image-2.png)
 
 حال به کمک دستور 
 `size`
 بررسی می‌کنیم که کدهای آن به چه بخش‌هایی اختصاص دارند:
 
-![size](image-3.png)
+![size](./figs/image-3.png)
 
 **واحد اعداد فوق بایت هستند.**
 
@@ -110,12 +110,12 @@ instance
 
 به کمک دستور `ldd` کتابخانه‌های مشترکی که توسط دستور ls استفاده شده است را مشاهده می‌کنیم:
 
-![ldd ls](image-4.png)
+![ldd ls](./figs/image-4.png)
 
 همچنین خروجی برای برنامه‌ی `nano`
 :
 
-![ldd nano](image-5.png)
+![ldd nano](./figs/image-5.png)
 
 ## آدرس‌های بخش‌های مختلف حافظه‌ی پردازه
 
@@ -141,7 +141,7 @@ int main(void){
 
 نتیجه اجرا:
 
-![man etext](image-6.png)
+![man etext](./figs/image-6.png)
 
 واضحا مقدار `end` بزرگت‌تر از `edata` و آن هم بزرگ‌تر از `etext` است.
 پس ساختار بالا صحیح است.
@@ -176,7 +176,7 @@ int main() {
 
 نتیجه‌ی اجرا:
 
-![heap](image-7.png)
+![heap](./figs/image-7.png)
 
 سپس تابع بازگشتی‌ای می‌نویسیم که خودش را تا عمق ۱۰۰ صدا بزند و هر بار یک متغیر لوکال داخل خودش بسازد و آدرس آن را چاپ کند. 
 
@@ -201,6 +201,7 @@ int main(void) {
 
 نتیجه:
 
-![recursive](image-8.png)
+![recursive](./figs/image-8.png)
 
 از آنجا که stack در بسیاری از معماری‌ها (مثل x86/x86_64) به سمت آدرس‌های پایین‌تر رشد می‌کند، آدرس متغیر i در هر بار فراخوانی کمتر از دفعه قبلی خواهد شد.
+
